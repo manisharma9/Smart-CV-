@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mani Sharma | Futuristic CV and Job Radar</title>
+    <meta
+      name="description"
+      content="A futuristic portfolio and job radar for Mani Sharma, blending resume storytelling with live Ireland-focused job matching."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&family=Syne:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-orb orb-one" aria-hidden="true"></div>
+    <div class="page-orb orb-two" aria-hidden="true"></div>
+    <div class="page-orb orb-three" aria-hidden="true"></div>
+    <div class="page-noise" aria-hidden="true"></div>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="topbar">
+      <a class="brand" href="#hero" aria-label="Mani Sharma home">
+        <span class="brand-mark">MS</span>
+        <span class="brand-copy">
+          <strong>Mani Sharma</strong>
+          <span>Business analytics and job radar</span>
+        </span>
+      </a>
+
+      <nav class="nav">
+        <a href="#radar">Radar</a>
+        <a href="#trajectory">Trajectory</a>
+        <a href="#systems">Systems</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section" id="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Future-facing profile</p>
+          <h1>Resume intelligence designed to become a live career engine.</h1>
+          <p class="hero-text">
+            This portfolio now does two jobs at once. It presents Mani Sharma in
+            a more cinematic, futuristic way and it doubles as an opportunity
+            radar for Irish business analysis roles that fit his background.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#radar">Open Live Radar</a>
+            <a
+              class="button button-secondary"
+              href="assets/mani-sharma-cv.pdf"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Open CV PDF
+            </a>
+          </div>
+
+          <div class="hero-tags" aria-label="Career focus tags">
+            <span>Business Analyst</span>
+            <span>Business Analytics</span>
+            <span>Reporting Analyst</span>
+            <span>Dublin / Ireland</span>
+            <span>Hybrid / Remote</span>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal" data-tilt>
+          <p class="panel-label">Radar status</p>
+
+          <div class="identity-block">
+            <div class="identity-core-wrap" aria-hidden="true">
+              <span class="identity-pulse"></span>
+              <span class="identity-core"></span>
+            </div>
+
+            <div>
+              <h2>Mani Sharma</h2>
+              <p>Entry-level business analytics and analyst pathways</p>
+            </div>
+          </div>
+
+          <dl class="hero-stats">
+            <div>
+              <dt>Location base</dt>
+              <dd>Dublin, Ireland</dd>
+            </div>
+            <div>
+              <dt>Experience depth</dt>
+              <dd>4+ years monitoring and reporting</dd>
+            </div>
+            <div>
+              <dt>Live sources</dt>
+              <dd id="live-source-count">Checking feeds...</dd>
+            </div>
+            <div>
+              <dt>Target tracks</dt>
+              <dd id="target-role-count">Loading role map...</dd>
+            </div>
+          </dl>
+
+          <div class="signal-panel">
+            <span class="signal-pill">CV-aware matching</span>
+            <span class="signal-pill">Refresh on demand</span>
+            <span class="signal-pill">Fast apply routing</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="metrics section" id="signal">
+        <article class="metric-card reveal" data-tilt>
+          <p class="metric-label">Escalation reduction</p>
+          <p class="metric-value" data-value="25" data-suffix="%">0%</p>
+          <p class="metric-text">
+            Monitoring workflow improvements reduced manual escalations.
+          </p>
+        </article>
+
+        <article class="metric-card reveal" data-tilt>
+          <p class="metric-label">Delay reduction</p>
+          <p class="metric-value" data-value="30" data-suffix="%">0%</p>
+          <p class="metric-text">
+            Proactive log analysis shortened incident resolution delays.
+          </p>
+        </article>
+
+        <article class="metric-card reveal" data-tilt>
+          <p class="metric-label">Alert quality gain</p>
+          <p class="metric-value" data-value="20" data-suffix="%">0%</p>
+          <p class="metric-text">
+            Threshold and dashboard tuning cut false alerts significantly.
+          </p>
+        </article>
+
+        <article class="metric-card reveal" data-tilt>
+          <p class="metric-label">Availability support</p>
+          <p class="metric-value" data-value="99" data-suffix="%">0%</p>
+          <p class="metric-text">
+            Contributed to strong uptime across monitored applications.
+          </p>
+        </article>
+      </section>
+
+      <section class="section radar-section" id="radar">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Opportunity radar</p>
+          <h2>Latest roles, filtered through the CV instead of generic keyword noise.</h2>
+          <p class="section-copy">
+            The matcher prioritises business analyst, business analytics,
+            reporting and adjacent analyst roles in Ireland, then surfaces live
+            openings with direct apply links.
+          </p>
+        </div>
+
+        <div class="radar-grid">
+          <aside class="control-card reveal">
+            <div class="control-top">
+              <div>
+                <p class="card-kicker">Live refresh</p>
+                <h3>Job match engine</h3>
+              </div>
+              <button class="button button-primary button-compact" id="refresh-jobs" type="button">
+                Refresh jobs
+              </button>
+            </div>
+
+            <div class="status-strip">
+              <span class="status-chip" id="jobs-status">Booting</span>
+              <span class="status-note" id="jobs-updated">Preparing live data...</span>
+            </div>
+
+            <p class="control-copy" id="jobs-note">
+              Loading live provider status and role filters.
+            </p>
+
+            <div class="source-list" id="source-list"></div>
+
+            <div class="role-shell">
+              <p class="card-kicker">Role focus</p>
+              <div class="role-pills" id="role-filters"></div>
+            </div>
+
+            <div class="shortcut-shell">
+              <p class="card-kicker">Search more boards</p>
+              <div class="shortcut-grid" id="shortcut-grid"></div>
+            </div>
+          </aside>
+
+          <section class="cv-signal-card reveal">
+            <p class="card-kicker">Resume intelligence</p>
+            <h3>What the radar looks for</h3>
+
+            <div class="signal-grid">
+              <article>
+                <span>Primary path</span>
+                <strong>Business analyst and business analytics roles</strong>
+              </article>
+              <article>
+                <span>Operational depth</span>
+                <strong>Cloud monitoring, dashboards, incident analysis</strong>
+              </article>
+              <article>
+                <span>Reporting fit</span>
+                <strong>Trend analysis, weekly reporting, workflow improvement</strong>
+              </article>
+              <article>
+                <span>Refresh rhythm</span>
+                <strong><span id="refresh-interval">15</span> minute live checks while open</strong>
+              </article>
+            </div>
+
+            <div class="tag-cloud" id="profile-skills"></div>
+          </section>
+        </div>
+
+        <div class="jobs-head reveal">
+          <div>
+            <p class="card-kicker">Matched openings</p>
+            <h3 id="jobs-heading">Live roles aligned to the current CV profile</h3>
+          </div>
+          <p class="jobs-meta" id="jobs-count">Scanning job feeds...</p>
+        </div>
+
+        <div class="job-list" id="job-list" aria-live="polite"></div>
+
+        <div class="job-empty hidden" id="job-empty">
+          <h3>No live roles matched this filter yet.</h3>
+          <p>
+            Try a different role focus or use the quick board shortcuts above
+            for a wider manual search.
+          </p>
+        </div>
+      </section>
+
+      <section class="section split-section" id="overview">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Profile</p>
+          <h2>Built at the edge of operations, analytics, reporting, and action.</h2>
+        </div>
+
+        <div class="split-layout">
+          <article class="glass-card reveal">
+            <p class="card-kicker">Summary</p>
+            <p class="lead">
+              Mani combines cloud operations discipline with an emerging
+              business analytics lens. That makes him well suited to roles where
+              teams need someone dependable enough for operational reality and
+              analytical enough to turn patterns into decisions.
+            </p>
+          </article>
+
+          <article class="glass-card reveal">
+            <p class="card-kicker">Current focus</p>
+            <ul class="focus-list">
+              <li>Move into business analyst and analytics-focused roles</li>
+              <li>Translate operational signals into clearer business insight</li>
+              <li>Support stakeholders with reporting, dashboards, and analysis</li>
+              <li>Build from monitoring expertise into stronger business impact</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="trajectory">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Trajectory</p>
+          <h2>From frontline technical support to operational intelligence and reporting.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-card reveal" data-tilt>
+            <div class="timeline-meta">
+              <span class="timeline-date">08/2018 - 11/2018</span>
+              <span class="timeline-company">Sutherland</span>
+            </div>
+            <h3>Technical Support Analyst (L1)</h3>
+            <p>
+              Worked on frontline diagnostics across hardware, software,
+              operating systems, and network issues while keeping service
+              quality steady through structured escalation and documentation.
+            </p>
+            <ul>
+              <li>Performed real-time troubleshooting across user environments</li>
+              <li>Supported server availability monitoring and incident escalation</li>
+              <li>Guided customers through step-by-step technical resolution</li>
+            </ul>
+          </article>
+
+          <article class="timeline-card reveal" data-tilt>
+            <div class="timeline-meta">
+              <span class="timeline-date">11/2018 - 12/2022</span>
+              <span class="timeline-company">Tata Consultancy Services</span>
+            </div>
+            <h3>Cloud Monitoring Analyst</h3>
+            <p>
+              Monitored EC2 instances and applications with Dynatrace and
+              CloudWatch, helping teams detect anomalies early, restore
+              stability faster, and reduce avoidable downtime.
+            </p>
+            <ul>
+              <li>Reviewed logs, dashboards, and metrics for proactive detection</li>
+              <li>Investigated incidents and documented root causes</li>
+              <li>Recommended workflow changes to reduce repeated alerts</li>
+            </ul>
+          </article>
+
+          <article class="timeline-card reveal" data-tilt>
+            <div class="timeline-meta">
+              <span class="timeline-date">11/2018 - 12/2022</span>
+              <span class="timeline-company">Tata Consultancy Services</span>
+            </div>
+            <h3>Incident and Reporting Analyst</h3>
+            <p>
+              Turned operational activity into weekly reports, risk visibility,
+              and actionable trend insight for managers and engineering teams.
+            </p>
+            <ul>
+              <li>Produced weekly performance reporting for engineering leaders</li>
+              <li>Highlighted operational risks using data-led analysis</li>
+              <li>Improved threshold logic and dashboard accuracy</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="systems">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Systems</p>
+          <h2>Projects and technical tools shaped around observability, reporting, and control.</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal" data-tilt>
+            <p class="card-kicker">Project</p>
+            <h3>Monitoring optimisation</h3>
+            <p>
+              Tuned CloudWatch thresholds to improve alert accuracy and reduce
+              false positives.
+            </p>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <p class="card-kicker">Project</p>
+            <h3>Incident pattern analysis</h3>
+            <p>
+              Identified recurring issues and recommended workflow changes that
+              reduced repeat alerts.
+            </p>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <p class="card-kicker">Project</p>
+            <h3>Dashboard enhancement</h3>
+            <p>
+              Updated Dynatrace dashboards for sharper visibility into EC2 and
+              application behaviour.
+            </p>
+          </article>
+        </div>
+
+        <div class="tooling-grid">
+          <article class="glass-card reveal">
+            <p class="card-kicker">Technical toolkit</p>
+            <div class="tag-cloud">
+              <span>CloudWatch Logs</span>
+              <span>CloudTrail</span>
+              <span>IAM</span>
+              <span>S3</span>
+              <span>ELB</span>
+              <span>AWS Console</span>
+              <span>Dynatrace</span>
+              <span>ServiceNow</span>
+              <span>Basic SQL</span>
+              <span>EC2 Monitoring</span>
+            </div>
+          </article>
+
+          <article class="glass-card reveal">
+            <p class="card-kicker">Core strengths</p>
+            <div class="tag-cloud warm">
+              <span>Data Analysis</span>
+              <span>Incident Management</span>
+              <span>Reporting Insight</span>
+              <span>Problem Solving</span>
+              <span>Attention to Detail</span>
+              <span>Teamwork</span>
+              <span>Fast Learner</span>
+              <span>Reliable Delivery</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section education-section" id="foundations">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Foundations</p>
+          <h2>Academic grounding with multilingual communication and strong technical context.</h2>
+        </div>
+
+        <div class="foundation-grid">
+          <article class="foundation-card reveal">
+            <p class="card-kicker">Education</p>
+            <h3>MSc Business Analytics</h3>
+            <p>Maynooth University</p>
+          </article>
+
+          <article class="foundation-card reveal">
+            <p class="card-kicker">Education</p>
+            <h3>Bachelor of Computer Application</h3>
+            <p>Yashwantrao Chavan University, Mumbai (2018)</p>
+          </article>
+
+          <article class="foundation-card reveal">
+            <p class="card-kicker">Languages</p>
+            <h3>English, Hindi, Punjabi</h3>
+            <p>Fluent across professional and day-to-day communication.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="contact-shell reveal">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Ready to turn signal into business value.</h2>
+            <p class="contact-text">
+              Mani is looking for opportunities where analytical thinking,
+              operational awareness, and structured reporting can create real
+              business momentum.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a class="button button-primary" href="mailto:manisharma9411@gmail.com">
+              Email Mani
+            </a>
+            <a class="button button-secondary" href="tel:+353892036866">
+              Call +353 89 203 6866
+            </a>
+          </div>
+
+          <dl class="contact-grid">
+            <div>
+              <dt>Email</dt>
+              <dd>
+                <a href="mailto:manisharma9411@gmail.com">manisharma9411@gmail.com</a>
+              </dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:+353892036866">+353 89 203 6866</a></dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Dublin, Ireland</dd>
+            </div>
+            <div>
+              <dt>CV</dt>
+              <dd>
+                <a href="assets/mani-sharma-cv.pdf" target="_blank" rel="noreferrer">
+                  View PDF version
+                </a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Portfolio and live job radar for Mani Sharma.</p>
+      <p>&copy; <span id="year"></span> Mani Sharma</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
